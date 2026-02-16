@@ -54,7 +54,7 @@ def calculate_speed(prev_gray, curr_gray):
 
     # 速度演算
     # flow[..., 0] = x方向, flow[..., 1] = y方向
-   mag_x = flow[..., 0]
+    mag_x = flow[..., 0]
 
     # 外れ値除去: メディアン（中央値）を採用して突発的なノイズを抑制
     avg_px_per_frame = np.median(mag_x)
